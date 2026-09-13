@@ -56,3 +56,7 @@ syntax keyword phpFunctions
     \ str_contains
     \ str_ends_with
     \ str_starts_with
+
+syntax keyword phpKeyword
+    \ fn
+    \ match
