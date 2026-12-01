@@ -40,17 +40,73 @@ syntax keyword phpClasses
     \ ValueError
     \ WeakMap
 
+syn keyword phpConstants
+    \ FILEINFO_CONTINUE
+    \ FILEINFO_MIME
+    \ FILEINFO_MIME_ENCODING
+    \ FILEINFO_MIME_TYPE
+    \ FILEINFO_NONE
+    \ FILEINFO_PRESERVE_ATIME
+    \ FILEINFO_RAW
+    \ FILEINFO_SYMLINK
+    \ FILTER_FLAG_ALLOW_FRACTION
+    \ FILTER_FLAG_ALLOW_SCIENTIFIC
+    \ FILTER_FLAG_ALLOW_THOUSAND
+    \ FILTER_FLAG_EMAIL_UNICODE
+    \ FILTER_FLAG_EMPTY_STRING_NULL
+    \ FILTER_FLAG_ENCODE_AMP
+    \ FILTER_FLAG_GLOBAL_RANGE
+    \ FILTER_FLAG_HOSTNAME
+    \ FILTER_FLAG_IPV4
+    \ FILTER_FLAG_IPV4
+    \ FILTER_FLAG_IPV6
+    \ FILTER_FLAG_IPV6
+    \ FILTER_FLAG_NO_ENCODE_QUOTES
+    \ FILTER_FLAG_NO_PRIV_RANGE
+    \ FILTER_FLAG_NO_RES_RANGE
+    \ FILTER_FLAG_PATH_REQUIRED
+    \ FILTER_FLAG_QUERY_REQUIRED
+    \ FILTER_FORCE_ARRAY
+    \ FILTER_NULL_ON_FAILURE
+    \ FILTER_REQUIRE_ARRAY
+    \ FILTER_REQUIRE_SCALAR
+    \ FILTER_VALIDATE_BOOL
+    \ FILTER_VALIDATE_BOOLEAN
+    \ FILTER_VALIDATE_EMAIL
+    \ FILTER_VALIDATE_FLOAT
+    \ FILTER_VALIDATE_INT
+    \ FILTER_VALIDATE_IP
+    \ FILTER_VALIDATE_MAC
+    \ FILTER_VALIDATE_REGEXP
+    \ FILTER_VALIDATE_URL
+
 syntax keyword phpFunctions
-    \ array_find
-    \ array_find_key
     \ array_all
     \ array_any
+    \ array_find
+    \ array_find_key
     \ array_is_list
     \ enum_exists
     \ fdatasync
-    \ fsync
     \ fdiv
+    \ filter_id
+    \ filter_input
+    \ filter_input_array
+    \ filter_list
+    \ filter_var
+    \ filter_var_array
+    \ finfo_buffer
+    \ finfo_close
+    \ finfo_file
+    \ finfo_get_flags
+    \ finfo_get_options
+    \ finfo_open
+    \ finfo_set_flags
+    \ finfo_set_options
+    \ fsync
     \ get_debug_type
+    \ json_validate
+    \ mime_content_type
     \ mysqli_execute_query
     \ mysqli_fetch_column
     \ str_contains
