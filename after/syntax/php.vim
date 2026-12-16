@@ -119,3 +119,25 @@ syntax keyword phpFunctions
 syntax keyword phpKeyword
     \ fn
     \ match
+
+" Bug fix(es)
+syn match phpUseNsSep /\\/ contained display
+syn keyword phpInclude use contained
+    \ nextgroup=phpUseKind,phpUseName skipwhite skipempty
+syn keyword phpUseKind function const contained
+    \ nextgroup=phpUseName skipwhite skipempty
+syn match phpUseName /\(\\\|\h\w*\)*\h\w*/ contained
+    \ contains=phpUseNsSep
+    \ nextgroup=phpUseAsKw,phpUseComma skipwhite skipempty
+syn keyword phpUseAsKw as contained
+    \ nextgroup=phpUseAliasName skipwhite skipempty
+syn match phpUseAliasName /\h\w*/ contained
+    \ nextgroup=phpUseComma skipwhite skipempty
+syn match phpUseComma /,/ contained
+    \ nextgroup=phpUseName skipwhite skipempty
+hi def link phpUseKind Keyword
+hi def link phpUseAsKw Keyword
+hi def link phpUseNsSep phpClass
+hi def link phpUseName phpClass
+hi def link phpUseAliasName phpClass
+hi def link phpUseComma Delimiter
