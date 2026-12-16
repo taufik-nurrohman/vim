@@ -79,13 +79,16 @@ syn keyword phpConstants
     \ FILTER_VALIDATE_MAC
     \ FILTER_VALIDATE_REGEXP
     \ FILTER_VALIDATE_URL
+    \ T_NAME_FULLY_QUALIFIED
 
 syntax keyword phpFunctions
     \ array_all
     \ array_any
     \ array_find
     \ array_find_key
+    \ array_first
     \ array_is_list
+    \ array_last
     \ enum_exists
     \ fdatasync
     \ fdiv
