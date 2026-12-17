@@ -79,6 +79,7 @@ syn keyword phpConstants
     \ FILTER_VALIDATE_MAC
     \ FILTER_VALIDATE_REGEXP
     \ FILTER_VALIDATE_URL
+    \ MB_ONIGURUMA_VERSION
     \ T_NAME_FULLY_QUALIFIED
 
 syntax keyword phpFunctions
@@ -109,6 +110,13 @@ syntax keyword phpFunctions
     \ fsync
     \ get_debug_type
     \ json_validate
+    \ mb_lcfirst
+    \ mb_ltrim
+    \ mb_rtrim
+    \ mb_str_pad
+    \ mb_str_split
+    \ mb_trim
+    \ mb_ucfirst
     \ mime_content_type
     \ mysqli_execute_query
     \ mysqli_fetch_column
